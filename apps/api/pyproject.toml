@@ -16,7 +16,7 @@ dependencies = [
   "aiosmtplib",
   "jinja2",
   "structlog",
-  "httpx>=0.28.1",
+  "httpx>=0.29.0",
   "babel>=2.18.0",
 ]
 
